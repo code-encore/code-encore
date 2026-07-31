@@ -42,7 +42,6 @@ I work with Python, LLMs, RAG systems, and LangChain to build intelligent applic
 **Languages**
 
 <img src="https://skillicons.dev/icons?i=js,py,php" />
-![Haskell](https://img.shields.io/badge/Haskell-5D4F85?style=for-the-badge&logo=haskell&logoColor=white)
 
 **Data & ML**
 
@@ -60,8 +59,6 @@ I work with Python, LLMs, RAG systems, and LangChain to build intelligent applic
 **Cloud & Databases**
 
 <img src="https://skillicons.dev/icons?i=aws,gcp,azure" />
-![DynamoDB](https://img.shields.io/badge/Amazon_DynamoDB-4053D6?style=for-the-badge&logo=amazondynamodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 **Design Tools**
 
@@ -112,12 +109,12 @@ I work with Python, LLMs, RAG systems, and LangChain to build intelligent applic
   <img src="https://komarev.com/ghpvc/?username=code-encore&style=flat-square&color=orange" alt="profile views" />
 </p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+- 🔭 I’m currently working on AI & Machine Learning Projects
+- 🌱 I’m currently learning Python, Machine Learning, Data Science, and Git
+- 👯 I’m looking to collaborate on Open Source AI/ML Projects
+- 🤔 I’m looking for help with Deep Learning and MLOps
+- 💬 Ask me about Python, Git, GitHub, React, and AI Basics
+- 📫 How to reach me: fwanuz@gmail.com
+- 😄 Pronouns: He/Him
+- ⚡ Fun fact: I’m a Mechanical Engineering student exploring AI ML 
 -->
