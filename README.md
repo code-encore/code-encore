@@ -2,7 +2,7 @@
 
 # Hi, I'm Anuj Pratap Singh 👋
 
-### Mechanical Engineer → AI/ML Engineer | Building intelligent systems that actually ship
+### AI/ML Engineer | Building intelligent systems that actually ship
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/anuzpratapsingh)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fwanuz@gmail.com)
